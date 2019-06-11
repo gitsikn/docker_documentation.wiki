@@ -1,3 +1,4 @@
+## Melihat Spesifikasi server
 melihat cpu = lscpu
 memory= free -m
 disk=  df -h
