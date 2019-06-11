@@ -1,0 +1,74 @@
+melihat cpu = lscpu
+memory= free -m
+disk=  df -h
+
+install atom in container Ubuntu server 16.04
+# Install the latest updates
+apt-get update
+apt-get upgrade -y
+
+1. install docker  
+# Download Docker
+curl -fsSL get.docker.com -o get-docker.sh
+# Install Docker using the stable channel (instead of the default "edge")
+CHANNEL=stable sh get-docker.sh
+# Remove Docker install script
+rm get-docker.sh
+
+2. install docker-compose
+
+sudo curl -L "https://github.com/docker/compose/releases/download/1.24.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+3. sudo chmod +x /usr/local/bin/docker-compose
+4. test instalasi docker-compose
+docker-compose --version
+
+Install AtoM
+5. download source code atom 
+versi 2.4
+git clone -b stable/2.4.x https://github.com/artefactual/atom.git nama_simpul
+
+versi 2.5
+git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul
+
+cd sikn
+6. membuat env variable
+export COMPOSE_FILE="$PWD/docker/docker-compose.dev.yml"
+atau dieksekusi dengan pilihan -f lokasi_file
+
+7. download image dan running container dari atom
+    contaier list (nginx, percona, worker, elasticsearch, memcahed, gearman, atom)
+
+masuk ke directory docker 
+ubah configurasi file docker_compose.yml 
+
+docker-compose -f nama_file.yml up -d 
+
+8. purge/hapus data dari database atom dengan mengunakan mode demo 
+
+docker-compose exec atom php symfony tools:purge --demo
+
+9. build stylesheets
+docker-compose exec atom make -C plugins/arDominionPlugin
+
+10. restart container worker
+docker-compose restart atom_worker 
+
+start/stop docker  seluruh container 
+docker stop $(docker ps -a -q)
+
+melihat log 
+docker-compose logs -f nama_container
+
+melihat seluruh container dengan status up/exited
+
+docker ps -a
+ 
+
+max virtual memory areas vm.max_map_count [65530] is too low, increase to at least [262144]
+solusi:
+
+tambahkan variable pada file /etc/sysctl.conf
+vm.max_map_count=262144
+
+nginx: [emerg] host not found in upstream "atom:9000" in /etc/nginx/nginx.conf:22
