@@ -50,7 +50,9 @@ docker-compose -f nama_file.yml up -d
 docker-compose exec atom php symfony tools:purge --demo
 
 9. build stylesheets
-docker-compose exec atom make -C plugins/arDominionPlugin
+docker-compose -f docker-compose-file.yml exec service_name make -C plugins/arDominionPlugin
+atau 
+docker exec container_id make -C plugins/arDominionPlugin
 
 10. restart container worker
 docker-compose restart atom_worker 
@@ -64,6 +66,9 @@ docker-compose logs -f nama_container
 melihat seluruh container dengan status up/exited
 
 docker ps -a
+
+mendapatkan container id 
+docker ps -aq
  
 
 max virtual memory areas vm.max_map_count [65530] is too low, increase to at least [262144]
