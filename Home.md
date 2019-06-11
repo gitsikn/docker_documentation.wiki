@@ -2,7 +2,7 @@ melihat cpu = lscpu
 memory= free -m
 disk=  df -h
 
-install atom in container Ubuntu server 16.04
+# install atom in container Ubuntu server 16.04
 # Install the latest updates
 apt-get update
 apt-get upgrade -y
