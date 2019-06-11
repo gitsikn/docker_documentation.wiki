@@ -49,7 +49,7 @@ docker-compose -f nama_file.yml up -d
 
 docker-compose exec atom php symfony tools:purge --demo
 
-9. build stylesheets
+### 9. build stylesheets
 docker-compose -f docker-compose-file.yml exec service_name make -C plugins/arDominionPlugin
 atau 
 docker exec container_id make -C plugins/arDominionPlugin
