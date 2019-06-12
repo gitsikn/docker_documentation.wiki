@@ -45,7 +45,8 @@ docker-compose -f docker-compose.yml up -d
 
 ### 6. build stylesheets
 ```
-docker-compose -f docker-compose-file.yml exec **service_name** make -C plugins/arDominionPlugin
+docker ps 
+docker-compose -f docker-compose-file.yml exec service_name make -C plugins/arDominionPlugin
 ```
 atau
 ```
