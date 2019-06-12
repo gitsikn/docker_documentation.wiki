@@ -25,11 +25,11 @@ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 ### 3. test instalasi docker-compose
 docker-compose --version
 
-4. Install AtoM
+### 4. Install AtoM
 
-versi 2.5\
+versi 2.5
 ```
-`git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul cd nama_simpul`
+git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul cd nama_simpul
 ```
 ### 6. membuat env variable dan menjalankan container
 ```
