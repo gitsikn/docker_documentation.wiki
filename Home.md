@@ -32,20 +32,16 @@ git clone -b stable/2.4.x https://github.com/artefactual/atom.git nama_simpul
 ***
 
 versi 2.5\
-### `git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul`
+### `git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul cd nama_simpul`
 
-cd sikn
-6. membuat env variable
+### 6. membuat env variable dan menjalankan container
+```
 export COMPOSE_FILE="$PWD/docker/docker-compose.dev.yml"
+```
 atau dieksekusi dengan pilihan -f lokasi_file
-
-7. download image dan running container dari atom
-    contaier list (nginx, percona, worker, elasticsearch, memcahed, gearman, atom)
-
-masuk ke directory docker 
-ubah configurasi file docker_compose.yml 
-
-docker-compose -f nama_file.yml up -d 
+```
+docker-compose -f docker-compose.yml up -d
+```
 
 8. purge/hapus data dari database atom dengan mengunakan mode demo 
 
