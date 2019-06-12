@@ -32,7 +32,7 @@ git clone -b stable/2.4.x https://github.com/artefactual/atom.git nama_simpul
 ***
 
 versi 2.5\
-git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul
+### `git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul`
 
 cd sikn
 6. membuat env variable
