@@ -8,13 +8,11 @@ disk=  df -h
 apt-get update
 apt-get upgrade -y
 
-1. install docker  
-# Download Docker
+1. download dan install docker  
+```
 curl -fsSL get.docker.com -o get-docker.sh
-# Install Docker using the stable channel (instead of the default "edge")
 CHANNEL=stable sh get-docker.sh
-# Remove Docker install script
-rm get-docker.sh
+```
 
 2. install docker-compose
 
