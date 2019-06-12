@@ -23,7 +23,9 @@ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 ```
 
 ### 3. test instalasi docker-compose
+```
 docker-compose --version
+```
 
 ### 4. Install AtoM
 
