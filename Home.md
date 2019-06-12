@@ -44,9 +44,13 @@ docker-compose -f docker-compose.yml up -d
 ```
 
 ### 6. build stylesheets
-`docker-compose -f docker-compose-file.yml exec service_name make -C plugins/arDominionPlugin`
+```
+docker-compose -f docker-compose-file.yml exec service_name make -C plugins/arDominionPlugin
+```
 atau
-`docker exec container_id make -C plugins/arDominionPlugin`
+```
+docker exec container_id make -C plugins/arDominionPlugin
+```
 
 ### 7. purge/hapus data dari database atom dengan mengunakan mode demo 
 
