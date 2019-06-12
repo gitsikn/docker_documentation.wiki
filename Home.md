@@ -24,16 +24,12 @@ sudo chmod +x /usr/local/bin/docker-compose
 ### 3. test instalasi docker-compose
 docker-compose --version
 
-Install AtoM
-5. download source code atom 
-versi 2.4
-git clone -b stable/2.4.x https://github.com/artefactual/atom.git nama_simpul
-
-***
+4. Install AtoM
 
 versi 2.5\
-### `git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul cd nama_simpul`
-
+```
+`git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul cd nama_simpul`
+```
 ### 6. membuat env variable dan menjalankan container
 ```
 export COMPOSE_FILE="$PWD/docker/docker-compose.dev.yml"
