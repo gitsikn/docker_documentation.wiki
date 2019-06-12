@@ -40,6 +40,7 @@ export COMPOSE_FILE="$PWD/docker/docker-compose.dev.yml"
 ```
 atau dieksekusi dengan pilihan -f lokasi_file
 ```
+cd nama_simpul 
 docker-compose -f docker-compose.yml up -d
 ```
 
