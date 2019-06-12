@@ -8,15 +8,17 @@ disk=  df -h
 apt-get update
 apt-get upgrade -y
 
-1. download dan install docker  
+### 1. download dan install docker  
 ```
 curl -fsSL get.docker.com -o get-docker.sh
 CHANNEL=stable sh get-docker.sh
 ```
 
-2. install docker-compose
+### 2. install docker-compose
 
+```
 sudo curl -L "https://github.com/docker/compose/releases/download/1.24.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+```
 
 3. sudo chmod +x /usr/local/bin/docker-compose
 4. test instalasi docker-compose
