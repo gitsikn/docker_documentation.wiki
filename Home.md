@@ -33,7 +33,7 @@ versi 2.5
 ```
 git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul cd nama_simpul
 ```
-### 6. membuat env variable dan menjalankan container
+### 5. membuat env variable dan menjalankan container
 ```
 export COMPOSE_FILE="$PWD/docker/docker-compose.dev.yml"
 ```
