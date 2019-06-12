@@ -43,14 +43,16 @@ cd nama_simpul
 docker-compose -f docker-compose.yml up -d
 ```
 
-8. purge/hapus data dari database atom dengan mengunakan mode demo 
-
-docker-compose exec atom php symfony tools:purge --demo
-
-### 9. build stylesheets
+### 6. build stylesheets
 `docker-compose -f docker-compose-file.yml exec service_name make -C plugins/arDominionPlugin`
 atau
 `docker exec container_id make -C plugins/arDominionPlugin`
+
+### 7. purge/hapus data dari database atom dengan mengunakan mode demo 
+
+docker-compose exec atom php symfony tools:purge --demo
+
+
 
 10. restart container worker
 docker-compose restart atom_worker 
