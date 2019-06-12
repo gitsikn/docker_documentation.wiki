@@ -29,7 +29,9 @@ Install AtoM
 versi 2.4
 git clone -b stable/2.4.x https://github.com/artefactual/atom.git nama_simpul
 
-versi 2.5
+***
+
+versi 2.5\
 git clone -b stable/2.5.x https://github.com/artefactual/atom.git nama_simpul
 
 cd sikn
