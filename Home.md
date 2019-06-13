@@ -31,7 +31,7 @@ docker-compose --version
 
 versi 2.5
 ```
-git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul && cd nama_simpul
+git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul && cd nama_simpul/docker/
 ```
 ### 5. membuat env variable dan menjalankan container
 ```
