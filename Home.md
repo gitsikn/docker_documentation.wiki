@@ -14,6 +14,10 @@ informasi disk
 ```
 df -h
 ```
+informasi OS
+```
+lsb_release -a
+```
 
 # install atom in container Ubuntu server 16.04
 # Install the latest updates
