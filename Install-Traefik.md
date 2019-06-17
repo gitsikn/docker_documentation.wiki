@@ -5,7 +5,7 @@ membuat network yang digunakan oleh traefik dan container
 docker network create --driver=overlay traefik-public
 ```
 membuat env variable
-
+```
 export EMAIL=nama_email &&
 export DOMAIN=nama_domain &&
 export USERNAME=admin &&
@@ -14,7 +14,7 @@ export HASHED_PASSWORD=$(openssl passwd -apr1 $PASSWORD) &&
 echo $HASHED_PASSWORD &&
 export CONSUL_REPLICAS=0 &&
 export TRAEFIK_REPLICAS=1
-
+```
 curl -L dockerswarm.rocks/traefik.yml -o traefik.yml
 
 deploy
