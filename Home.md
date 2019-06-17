@@ -20,10 +20,10 @@ lsb_release -a
 ```
 
 # install atom in container Ubuntu server 16.04
-# Install the latest updates
-apt-get update
-apt-get upgrade -y
-
+### Install the latest updates
+```
+apt-get update && apt-get upgrade -y
+```
 ### 1. download dan install docker  
 ```
 curl -fsSL get.docker.com -o get-docker.sh
