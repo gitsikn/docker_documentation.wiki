@@ -139,18 +139,15 @@ docker exec container_id make -C plugins/arDominionPlugin
 
 ### 7. purge/hapus data dari database atom dengan mengunakan mode demo 
 
+```
 docker-compose exec atom php symfony tools:purge --demo
-
+```
 
 
 10. restart container worker
-docker-compose restart atom_worker 
-
-start/stop docker  seluruh container 
-docker stop $(docker ps -a -q)
-
-melihat log 
-docker-compose logs -f nama_container
+```
+docker restart $(docker ps -a -q)
+```
 
 melihat seluruh container dengan status up/exited
 
