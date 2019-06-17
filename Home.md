@@ -58,6 +58,8 @@ docker-compose --version
 ### 4. Install AtoM
 
 versi 2.5
+
+sesuaikan nama_simpul
 ```
 git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul && cd nama_simpul/docker/
 ```
