@@ -63,6 +63,21 @@ sesuaikan **nama_simpul**, konfigurasi pada file **docker-stack.yml**
 ```
 git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul && cd nama_simpul/docker/
 ```
+sesuikan parameter database pada file docker-stack.yml
+
+password dapat digenerate menggunakan tools keypass
+```
+...
+#percona_database
+  percona:
+    image: percona:5.6
+    environment:
+      - MYSQL_ROOT_PASSWORD=my-secret-pw
+      - MYSQL_DATABASE=nama_simpul
+      - MYSQL_USER=nama_simpul
+      - MYSQL_PASSWORD=atom_12345
+...
+```
 ### 5. membuat env variable dan menjalankan container
 ```
 export COMPOSE_FILE="$PWD/docker/docker-compose.dev.yml"
