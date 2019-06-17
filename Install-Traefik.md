@@ -3,6 +3,7 @@ Persiapan
 membuat network yang digunakan oleh traefik dan container
 ```
 docker network create --driver=overlay traefik-public
+docker network ls 
 ```
 membuat env variable, sesuaikan parameter
 ```
