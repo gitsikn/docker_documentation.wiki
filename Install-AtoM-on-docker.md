@@ -77,6 +77,10 @@ docker node ls
 tambahkan baris vm.max_map_count=262144 di baris terakhir file  /etc/sysctl.conf
 kemudian reboot
 
+verifikasi perubahan dengan menjalankan
+```
+sysctl vm.max_map_count
+```
 
 ### 4. Install AtoM
 
