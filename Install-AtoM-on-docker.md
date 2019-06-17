@@ -97,6 +97,9 @@ password dapat digenerate menggunakan tools keypass
       - MYSQL_PASSWORD=atom_12345
 ...
 ```
+
+###sesuaikan bagian upstream "atom:9000" in /etc/nginx/nginx.conf:22 dengan nama_simpul
+
 ### 5. membuat env variable dan menjalankan container
 ```
 export COMPOSE_FILE="$PWD/docker/docker-compose.dev.yml"
