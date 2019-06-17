@@ -108,7 +108,7 @@ docker-compose -f docker-compose.yml up -d
 ```
 mode docker swarm 
 ```
-docker swarm deploy -c docker-stack.yml nama_stack
+docker stack deploy -c docker-stack.yml nama_stack
 ```
 
 ### 6. build stylesheets
