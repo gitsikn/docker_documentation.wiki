@@ -15,8 +15,11 @@ echo $HASHED_PASSWORD &&
 export CONSUL_REPLICAS=0 &&
 export TRAEFIK_REPLICAS=1
 ```
-curl -L dockerswarm.rocks/traefik.yml -o traefik.yml
 
+Download file konfigurasi traefik 
+```
+curl -L https://raw.githubusercontent.com/gitsikn/atom/stable/2.5.x/docker/traefik.yml -o traefik.yml
+```
 deploy
 ``` 
 docker stack deploy -c traefik.yml traefik-consul
