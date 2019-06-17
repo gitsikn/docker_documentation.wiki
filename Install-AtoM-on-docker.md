@@ -55,6 +55,25 @@ docker run hello-world
 docker-compose --version
 ```
 
+###Set up swarm mode
+set up swarm mode
+```
+docker swarm init
+```
+add manager nodes (optional)
+```
+docker swarm join-token manager
+```
+Add worker nodes (optional)
+```
+docker swarm join-token worker
+```
+check 
+```
+docker node ls
+```
+
+
 ### 4. Install AtoM
 
 versi 2.5
