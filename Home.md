@@ -4,8 +4,9 @@ melihat cpu
 ```
 lscpu
 ```
-```
+
 informasi memory
+
 ```
 free -m
 ```
