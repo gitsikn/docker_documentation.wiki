@@ -73,6 +73,10 @@ check
 docker node ls
 ```
 
+### Konfigurasi virtual memory untuk elasticsearch
+tambahkan baris vm.max_map_count=262144 di baris terakhir file  /etc/sysctl.conf
+kemudian reboot
+
 
 ### 4. Install AtoM
 
