@@ -4,7 +4,7 @@ membuat network yang digunakan oleh traefik dan container
 ```
 docker network create --driver=overlay traefik-public
 ```
-membuat env variable
+membuat env variable, sesuaikan parameter
 ```
 export EMAIL=nama_email &&
 export DOMAIN=nama_domain &&
