@@ -12,7 +12,7 @@ free -m
 ```
 informasi disk 
 ```
-disk=  df -h
+df -h
 ```
 
 # install atom in container Ubuntu server 16.04
