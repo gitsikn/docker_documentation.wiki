@@ -21,11 +21,9 @@ Download file konfigurasi traefik
 ```
 curl -L https://raw.githubusercontent.com/gitsikn/atom/stable/2.5.x/docker/traefik.yml -o traefik.yml
 ```
-deploy
+deploy traefik-consul
 ``` 
-docker stack deploy -c traefik.yml traefik-consul
-``` 
-``` 
+docker stack deploy -c traefik.yml traefik-consul 
 docker stack ps traefik-consul
 ``` 
 melihat log 
