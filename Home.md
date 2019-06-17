@@ -1,7 +1,16 @@
 ## Melihat Spesifikasi server
-melihat cpu = lscpu
-memory= free -m
+melihat cpu 
+``
+lscpu
+``
+memory
+``
+free -m
+``
+melihat memory
+``
 disk=  df -h
+``
 
 # install atom in container Ubuntu server 16.04
 # Install the latest updates
