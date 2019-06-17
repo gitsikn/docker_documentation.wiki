@@ -59,7 +59,7 @@ docker-compose --version
 
 versi 2.5
 
-sesuaikan nama_simpul
+sesuaikan **nama_simpul**, konfigurasi pada file **docker-stack.yml**
 ```
 git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul && cd nama_simpul/docker/
 ```
