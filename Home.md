@@ -44,6 +44,12 @@ sudo chmod +x /usr/local/bin/docker-compose
 sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 ```
 
+### test docker installation
+```
+docker --version
+docker run hello-world
+```
+
 ### 3. test instalasi docker-compose
 ```
 docker-compose --version
