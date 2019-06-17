@@ -8,7 +8,7 @@ docker network ls
 membuat env variable, sesuaikan parameter
 ```
 export EMAIL=nama_email &&
-export DOMAIN=nama_domain &&
+export DOMAIN=nama_root_domain &&
 export USERNAME=admin &&
 export PASSWORD=changethis &&
 export HASHED_PASSWORD=$(openssl passwd -apr1 $PASSWORD) &&
