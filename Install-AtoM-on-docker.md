@@ -122,6 +122,11 @@ mode docker swarm
 docker stack deploy -c docker-stack.yml nama_stack
 ```
 
+periksa seluruh container hingga seluruh container dengan status running 
+
+```
+docker ps -a 
+```
 ### 6. build stylesheets
 ```
 docker ps 
