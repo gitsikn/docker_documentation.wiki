@@ -1,1 +1,35 @@
-Install Traefik
+Persiapan
+
+membuat network yang digunakan oleh traefik dan container
+```
+docker network create --driver=overlay traefik-public
+```
+membuat env variable
+
+export EMAIL=nama_email &&
+export DOMAIN=nama_domain &&
+export USERNAME=admin &&
+export PASSWORD=changethis &&
+export HASHED_PASSWORD=$(openssl passwd -apr1 $PASSWORD) &&
+echo $HASHED_PASSWORD &&
+export CONSUL_REPLICAS=0 &&
+export TRAEFIK_REPLICAS=1
+
+curl -L dockerswarm.rocks/traefik.yml -o traefik.yml
+
+deploy
+``` 
+docker stack deploy -c traefik.yml traefik-consul
+``` 
+``` 
+docker stack ps traefik-consul
+``` 
+melihat log 
+``` 
+docker service logs traefik-consul_traefik
+``` 
+test web ui traefik
+https://traefik.nama_domain
+
+test web-ui consul
+https://consul.nama_domain
