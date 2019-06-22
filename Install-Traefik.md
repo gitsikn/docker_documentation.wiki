@@ -39,3 +39,71 @@ https://traefik.nama_domain
 
 test web-ui consul
 https://consul.nama_domain
+
+```
+
+docker network create web
+mkdir -p /opt/traefik
+
+touch /opt/traefik/docker-compose.yml
+---
+version: '2'
+
+services:
+  traefik:
+    image: traefik
+    restart: always
+    ports:
+      - 80:80
+      - 443:443
+    networks:
+      - web
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /opt/traefik/traefik.toml:/traefik.toml
+      - /opt/traefik/acme.json:/acme.json
+    container_name: traefik
+
+networks:
+  web:
+    external: true
+---
+
+touch /opt/traefik/acme.json && chmod 600 /opt/traefik/acme.json
+
+touch /opt/traefik/traefik.toml
+
+---
+debug = false
+
+logLevel = "ERROR"
+defaultEntryPoints = ["https","http"]
+
+[entryPoints]
+  [entryPoints.http]
+  address = ":80"
+    [entryPoints.http.redirect]
+    entryPoint = "https"
+  [entryPoints.https]
+  address = ":443"
+  [entryPoints.https.tls]
+
+[retry]
+
+[docker]
+endpoint = "unix:///var/run/docker.sock"
+domain = "dispustaka.karangasemkab.go.id"
+watch = true
+exposedByDefault = false
+
+[acme]
+email = "eka.wd88@gmail.com"
+storage = "acme.json"
+entryPoint = "https"
+onHostRule = true
+[acme.httpChallenge]
+entryPoint = "http"
+---
+
+docker-compose -f docker-compose.yml up -d 
+```
