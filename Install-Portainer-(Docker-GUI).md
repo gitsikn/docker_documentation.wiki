@@ -15,6 +15,8 @@ cd /opt/portainer/
 
 curl https://raw.githubusercontent.com/gitsikn/atom/stable/2.5.x/docker/portainer.yml -o portainer.yml
 ```
+
+nano portainer.yml
 ```
 version: '3.3'
 
@@ -69,4 +71,7 @@ volumes:
   portainer-data:
 
 ```
-
+###deploy portainer 
+```
+docker-compose -f portainer.yml up -d
+```
