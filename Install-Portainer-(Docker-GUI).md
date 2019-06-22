@@ -72,7 +72,16 @@ volumes:
   portainer-data:
 
 ```
-###deploy portainer 
+### deploy portainer 
 ```
 docker-compose -f portainer.yml up -d
 ```
+
+### Cek
+```
+docker ps
+docker logs portainer_container_id
+```
+
+### Cek User Interface
+https://portainer.domain_name
