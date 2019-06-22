@@ -4,8 +4,9 @@ a. buat domain untuk dashboard portainer
 contoh:
 portainer.karangasemkaba.go.id
 
+```
 export DOMAIN=portainer.karangasemkab.go.id
-
+```
 b. arahkan domain tersebut ke host docker (Private/Puclic IP)
 
 download/buat docker-compose untuk portainer simpan dalam file portainer.yml
