@@ -1,4 +1,8 @@
 Persiapan
+referensi:
+
+https://docs.traefik.io/user-guide/docker-and-lets-encrypt/
+
 
 membuat network yang digunakan oleh traefik dan container
 ```
