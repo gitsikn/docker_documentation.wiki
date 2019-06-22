@@ -23,6 +23,7 @@ export TRAEFIK_REPLICAS=1
 
 Download file konfigurasi traefik 
 ```
+cd /opt/traefik
 curl -L https://raw.githubusercontent.com/gitsikn/atom/stable/2.5.x/docker/traefik.yml -o traefik.yml
 ```
 deploy traefik-consul
