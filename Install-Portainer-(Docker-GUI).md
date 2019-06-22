@@ -1,7 +1,7 @@
 Persiapan
 
 a. buat domain untuk dashboard portainer
-contoh:
+contoh:  
 portainer.karangasemkaba.go.id
 
 ```
