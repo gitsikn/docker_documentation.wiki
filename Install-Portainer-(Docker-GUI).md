@@ -11,7 +11,7 @@ b. arahkan domain tersebut ke host docker (Private/Puclic IP)
 
 download/buat docker-compose untuk portainer simpan dalam file portainer.yml
 ```
-mkdir -p /opt/portainer
+mkdir -p /opt/portainer \
 cd /opt/portainer/
 
 curl https://raw.githubusercontent.com/gitsikn/atom/stable/2.5.x/docker/portainer.yml -o portainer.yml
