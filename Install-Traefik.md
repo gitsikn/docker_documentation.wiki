@@ -1,3 +1,5 @@
+### swarm mode
+
 Persiapan
 referensi:
 
@@ -42,7 +44,7 @@ test web-ui consul
 https://consul.nama_domain
 
 ```
-
+### single node
 docker network create web
 mkdir -p /opt/traefik
 
