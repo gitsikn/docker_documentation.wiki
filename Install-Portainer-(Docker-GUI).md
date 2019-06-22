@@ -5,7 +5,11 @@ contoh:
 portainer.karangasemkaba.go.id
 
 ```
-export DOMAIN=portainer.karangasemkab.go.id
+export DOMAIN=portainer.karangasemkab.go.id \
+export NODE_ID=$(docker info -f '{{.Swarm.NodeID}}')
+```
+```
+docker node update --label-add portainer.portainer-data=true $NODE_ID
 ```
 b. arahkan domain tersebut ke host docker (Private/Puclic IP)
 
@@ -90,9 +94,12 @@ volumes:
   portainer_data:
 ``
 
+### deploy portainer swarm mode
+```
+docker stack deploy -c portainer.yml portainer
+```
 
-
-### deploy portainer 
+### deploy portainer single node
 ```
 docker-compose -f portainer.yml up -d
 ```
