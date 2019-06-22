@@ -16,7 +16,7 @@ cd /opt/portainer/
 
 curl https://raw.githubusercontent.com/gitsikn/atom/stable/2.5.x/docker/portainer.yml -o portainer.yml
 ```
-
+untuk mode docker-swarm  
 nano portainer.yml
 ```
 version: '3.3'
@@ -70,8 +70,28 @@ networks:
 
 volumes:
   portainer-data:
-
 ```
+untuk single node
+```
+version: '2'
+
+services:
+  portainer:
+    image: portainer/portainer
+    command: -H unix:///var/run/docker.sock
+    restart: always
+    ports:
+      - 9000:9000
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - portainer_data:/data
+
+volumes:
+  portainer_data:
+``
+
+
+
 ### deploy portainer 
 ```
 docker-compose -f portainer.yml up -d
