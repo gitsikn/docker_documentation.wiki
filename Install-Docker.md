@@ -72,6 +72,14 @@ cek status experimental
 ```
 docker version -f '{{.Server.Experimental}}'
 ```
+Tuning virtual machines
+Edit /etc/sysctl.conf dengan menambahkan vm.max_map_count=262144 atau eksekusi perintah
+```
+sudo sysctl -w vm.max_map_count=262144
+```
+mkdir -p /etc/systemd/system/docker.service.d/ \
+touch /etc/systemd/system/docker.service.d/10-machine.conf \
+sudo sed -i '/ExecStart=\/usr\/bin\/dockerd/ s/$/--default-ulimit memlock=-1/' /etc/systemd/system/docker.service.d/10-machine.conf
 ```
 
 ###Set up swarm mode
