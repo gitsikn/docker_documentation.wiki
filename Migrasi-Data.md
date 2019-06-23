@@ -68,15 +68,18 @@ mysql -u root -p atom < /tmp/karangasem.sql
 
 ### jalankan pada container atom
 5. upgrade-sql
+```
 docker exec -it  a4b8718b39fa php symfony tools:upgrade-sql
-
+```
 6. index
+```
 docker exec -it  a4b8718b39fa php symfony search:populate
 docker exec -it  a4b8718b39fa php symfony cc
-
+```
 untuk kebutuhan test create admin akun
+```
 docker exec -it  a4b8718b39fa php symfony tools:add-superuser --email="admin@sikn.go.id" --password="password" admin
-
+```
 ukuran header plugins/arDominionPlugin/css/main.css
 empat bahasa default
 default culture
