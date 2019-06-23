@@ -24,11 +24,15 @@ export USE_HOSTNAME=dispustaka.karangasemkab.go.id
 echo $USE_HOSTNAME > /etc/hostname
 hostname -F /etc/hostname
 ```
-
-# install atom in container Ubuntu server 16.04
 ### Install the latest updates
 ```
+Ubuntu
 apt-get update && apt-get upgrade -y
+```
+CentOS
+```
+yum update -y \
+yum upgrade
 ```
 ### 1. download dan install docker  
 ```
