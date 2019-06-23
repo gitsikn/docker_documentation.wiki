@@ -39,6 +39,10 @@ yum upgrade
 curl -fsSL get.docker.com -o get-docker.sh
 CHANNEL=stable sh get-docker.sh
 ```
+### Configure Docker to start on boot
+```
+sudo systemctl enable docker
+```
 
 ### 2. install docker-compose
 
