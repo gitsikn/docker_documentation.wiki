@@ -77,14 +77,18 @@ Edit /etc/sysctl.conf dengan menambahkan vm.max_map_count=262144 atau eksekusi p
 ```
 sudo sysctl -w vm.max_map_count=262144
 ```
+reboot 
 ```
 mkdir -p /etc/systemd/system/docker.service.d/ \
 touch /etc/systemd/system/docker.service.d/10-machine.conf \
 sudo sed -i '/ExecStart=\/usr\/bin\/dockerd/ s/$/--default-ulimit memlock=-1/' /etc/systemd/system/docker.service.d/10-machine.conf
 ```
+```
+echo -e "[Service]\nLimitMEMLOCK=infinity" | SYSTEMD_EDITOR=tee systemctl edit docker.service
+systemctl daemon-reload && systemctl restart docker
+```
 
 ###Set up swarm mode
-set up swarm mode
 ```
 docker swarm init
 ```
@@ -101,21 +105,6 @@ check
 docker node ls
 ```
 
-### Konfigurasi virtual memory untuk elasticsearch
-tambahkan baris vm.max_map_count=262144 di baris terakhir file  /etc/sysctl.conf
-kemudian reboot
-
-verifikasi perubahan dengan menjalankan
-```
-sysctl vm.max_map_count
-```
 
 
 
-max virtual memory areas vm.max_map_count [65530] is too low, increase to at least [262144]
-solusi:
-
-tambahkan variable pada file /etc/sysctl.conf
-vm.max_map_count=262144
-
-nginx: [emerg] host not found in upstream "atom:9000" in /etc/nginx/nginx.conf:22
