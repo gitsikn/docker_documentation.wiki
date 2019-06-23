@@ -60,6 +60,8 @@ mysql -u root -p 'new_database < /tmp/database.sql;'
 contoh:
 mysql -u root -p atom < /tmp/karangasem.sql
 
+
+### jalankan pada container atom
 5. upgrade-sql
 docker exec -it  a4b8718b39fa php symfony tools:upgrade-sql
 
