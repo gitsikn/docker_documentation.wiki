@@ -13,9 +13,9 @@ systemctl restart docker
 cek status experimental 
 docker version -f '{{.Server.Experimental}}'
 ```
-export DOMAIN=karangasemkab.go.id \
-export ADMIN_USER=admin \
-export ADMIN_PASSWORD=password \
+export DOMAIN=karangasemkab.go.id &&
+export ADMIN_USER=admin &&
+export ADMIN_PASSWORD=password &&
 export HASHED_PASSWORD=$(openssl passwd -apr1 $ADMIN_PASSWORD) \
 export TRAEFIK_PUBLIC_TAG=traefik-public
 ```
