@@ -4,6 +4,7 @@ versi 2.5
 
 sesuaikan **nama_simpul**, konfigurasi pada file **docker-stack.yml**
 ```
+cd /
 git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul && cd nama_simpul/docker/
 ```
 sesuikan parameter database pada file docker-stack.yml
@@ -22,7 +23,7 @@ password dapat digenerate menggunakan tools keypass
 ...
 ```
 
-###sesuaikan bagian upstream "atom:9000" in /etc/nginx/nginx.conf:22 dengan nama_simpul
+### sesuaikan bagian upstream "atom:9000" in /etc/nginx/nginx.conf:22 dengan nama_simpul
 
 ### 5. membuat env variable dan menjalankan container
 ```
