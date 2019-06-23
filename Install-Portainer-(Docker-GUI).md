@@ -2,7 +2,7 @@ Persiapan
 
 a. buat domain untuk dashboard portainer
 contoh:  
-portainer.karangasemkaba.go.id
+portainer.karangasemkab.go.id
 
 ```
 export DOMAIN=portainer.karangasemkab.go.id \
