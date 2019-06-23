@@ -58,6 +58,15 @@ docker run hello-world
 ```
 docker-compose --version
 ```
+### Set Docker Experimental
+
+```
+echo $'{\n    "experimental": true\n}' | sudo tee /etc/docker/daemon.json;
+systemctl restart docker
+```
+cek status experimental 
+docker version -f '{{.Server.Experimental}}'
+```
 
 ###Set up swarm mode
 set up swarm mode
