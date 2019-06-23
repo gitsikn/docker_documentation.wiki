@@ -33,7 +33,10 @@ input password
 
 cp -rf /tmp/favicon.ico /nama_simpul/
 
+chmod 644 images/logo.png
+chmod 644 favicon.ico
 
+```
 
 
 1. hapus database (seluruh tabel dan data)
@@ -73,10 +76,6 @@ docker exec -it  a4b8718b39fa php symfony cc
 
 untuk kebutuhan test create admin akun
 docker exec -it  a4b8718b39fa php symfony tools:add-superuser --email="admin@sikn.go.id" --password="password" admin
-
-
-chmod 644 images/logo.png
-chmod 644 favicon.ico
 
 ukuran header plugins/arDominionPlugin/css/main.css
 empat bahasa default
