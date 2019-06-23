@@ -12,8 +12,10 @@ input password
 
 download objek digital
 ```
-rsync -r -v --progress -e ssh anri@demo.sikn.go.id:/usr/share/nginx/karangasem/uploads /karangasem
+rsync -r -v --progress -e ssh anri@demo.sikn.go.id:/usr/share/nginx/karangasem/uploads /tmp/karangasem
 input password
+
+cp -rf /tmp/karangasem/uploads /karangasem/uploads 
 ```
 
 download logo
@@ -73,8 +75,8 @@ untuk kebutuhan test create admin akun
 docker exec -it  a4b8718b39fa php symfony tools:add-superuser --email="admin@sikn.go.id" --password="password" admin
 
 
-chmod 644 logo.png
-chmod 644 favincon.ico
+chmod 644 images/logo.png
+chmod 644 favicon.ico
 
 ukuran header plugins/arDominionPlugin/css/main.css
 empat bahasa default
