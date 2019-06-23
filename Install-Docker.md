@@ -69,7 +69,9 @@ echo $'{\n    "experimental": true\n}' | sudo tee /etc/docker/daemon.json;
 systemctl restart docker
 ```
 cek status experimental 
+```
 docker version -f '{{.Server.Experimental}}'
+```
 ```
 
 ###Set up swarm mode
