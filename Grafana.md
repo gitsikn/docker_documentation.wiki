@@ -1,4 +1,3 @@
 ``` 
-CREATE USER 'grafanaReader' IDENTIFIED BY 'password';
-GRANT SELECT ON mydatabase.mytable TO 'grafanaReader';
+grant select on anri.* to 'garafana'@'%' identified by 'password';
 ```
