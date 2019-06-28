@@ -1,3 +1,3 @@
 ``` 
-grant select on anri.* to 'garafana'@'%' identified by 'password';
+grant select on anri.* to 'grafana'@'%' identified by 'password';
 ```
