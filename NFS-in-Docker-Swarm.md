@@ -37,3 +37,7 @@ mount -t nfs ip_nfs_server:/path/to/source-server /path/to/target-client
 mount -t nfs 192.168.101.100:/var/nfsshare /mnt/nfs/var/nfsshare/
 
 df -kh
+
+--
+
+https://www.suse.com/documentation/sle-ha-12/singlehtml/book_sleha_techguides/book_sleha_techguides.html
