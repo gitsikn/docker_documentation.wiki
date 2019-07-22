@@ -22,9 +22,16 @@ input password
 
 4. copy file xml dari host ke atom container
 ```
-docker cp /backup_data/arsip-statis-direktorat-pembangunan-desa-ditbangdes.xml 7db0f944fd2b :/tmp/arsip-statis-direktorat-pembangunan-desa-ditbangdes.xml
+docker cp /backup_data/nama_deskripsi.xml 7db0f944fd2b:/jikn/deskripsi_arsip.xml
 ```
 
-import file xml ke atom
-php symfony import:bulk --output="/tmp/output-results.csv" /tmp 
+5. import file xml ke atom
 
+Format XML
+```
+php symfony import:bulk --output="/tmp/output-results.csv" /jikn 
+```
+Format CSV
+```
+php symfony csv:import --output="/tmp/output-results.csv" /jikn/nama_deskripsi.csv
+```
