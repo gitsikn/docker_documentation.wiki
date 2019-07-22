@@ -13,8 +13,10 @@ rsync -r -v --progress -e ssh anri@103.28.21.27:/home/anri/XML_FOR_JIKN/nama_des
 
 input password
 
-copy file xml dari host ke atom container
+4. copy file xml dari host ke atom container
+```
 docker cp /backup_data/arsip-statis-direktorat-pembangunan-desa-ditbangdes.xml 7db0f944fd2b :/tmp/arsip-statis-direktorat-pembangunan-desa-ditbangdes.xml
+```
 
 import file xml ke atom
 php symfony import:bulk --output="/tmp/output-results.csv" /tmp 
