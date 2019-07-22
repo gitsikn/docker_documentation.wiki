@@ -8,7 +8,7 @@ php symfony export:bulk --public --items-until-update=5 --single-slug="nama_slug
 ```
 4. download file xml dari server sumber data ke server tujuan
 ```
-rsync -r -v --progress -e ssh anri@103.28.21.27:/home/anri/XML_FOR_JIKN/arsip-statis-direktorat-pembangunan-desa-ditbangdes.xml /backup_data/
+rsync -r -v --progress -e ssh anri@103.28.21.27:/home/anri/XML_FOR_JIKN/nama_deskripsi.xml /backup_data/
 ```
 
 input password
