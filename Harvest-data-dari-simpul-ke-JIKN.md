@@ -33,5 +33,5 @@ php symfony import:bulk --output="/tmp/output-results.csv" /jikn
 ```
 Format CSV
 ```
-php symfony csv:import --output="/tmp/output-results.csv" /jikn/nama_deskripsi.csv
+php symfony csv:import /jikn/nama_deskripsi.csv
 ```
