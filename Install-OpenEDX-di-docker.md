@@ -18,4 +18,9 @@ make dev.checkout
 make dev.clone
 make dev.provision
 ```
+### start openedx service
+`
+make dev.up
+`
+
 
