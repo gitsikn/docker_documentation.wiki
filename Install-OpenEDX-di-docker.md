@@ -20,11 +20,11 @@ make dev.checkout
 make dev.clone
 make dev.provision
 ```
-### start openedx service
+### Start openedx service
 `
 make dev.up
 `
-
+### URL openedx
 | Services            |                URL                |
 |---------------------|:---------------------------------:|
 | Catalog/Discovery   |  http://localhost:18381/api-docs/ |
@@ -34,4 +34,9 @@ make dev.up
 | Notes/edx-notes-api | http://localhost:18120/api/v1/    |
 | Studio/CMS          | http://localhost:18010/           |
 
-
+### Update Latest Image 
+`
+make down
+make pull
+make dev.up
+`
