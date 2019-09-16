@@ -23,4 +23,13 @@ make dev.provision
 make dev.up
 `
 
+| Services            |                URL                |
+|---------------------|:---------------------------------:|
+| Catalog/Discovery   |  http://localhost:18381/api-docs/ |
+| Credentials         |   http://localhost:18150/api/v2/  |
+| E-Commerce/Otto     | http://localhost:18130/dashboard/ |
+| LMS                 | http://localhost:18000/           |
+| Notes/edx-notes-api | http://localhost:18120/api/v1/    |
+| Studio/CMS          | http://localhost:18010/           |
+
 
