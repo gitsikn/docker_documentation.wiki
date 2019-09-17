@@ -28,3 +28,8 @@ membuat virtual environment
 virtualenv env
 source env/bin/activate
 ```
+generate project
+```
+mkdocs new my-project
+cd my-project
+```
