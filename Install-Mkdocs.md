@@ -1,5 +1,6 @@
 Referensi
 https://www.mkdocs.org/
+https://romandc.com/techtalk-mkdocs/
 
 install Mkdocs  
 Kebutuhan
