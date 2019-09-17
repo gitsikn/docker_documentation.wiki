@@ -4,7 +4,7 @@ Python
 PIP 
 MkDocs supports Python versions 2.7, 3.4, 3.5, 3.6, 3.7 and pypy.
 
-Enable the EPEL repository
+Enable the EPEL repository  
 ``
 yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
 ``
@@ -16,4 +16,8 @@ sudo yum install python-pip
 Install virtualenv
 ```
 pip install virtualenv
+```
+Upgrade PIP 
+```
+pip install --upgrade pip
 ```
