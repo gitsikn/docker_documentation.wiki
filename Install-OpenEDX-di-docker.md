@@ -36,7 +36,7 @@ make dev.up
 
 ### Update Latest Image 
 `
-make down
-make pull
-make dev.up
+make down  
+make pull  
+make dev.up 
 `
