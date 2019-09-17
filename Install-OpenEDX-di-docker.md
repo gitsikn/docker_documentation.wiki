@@ -35,8 +35,8 @@ make dev.up
 | Studio/CMS          | http://localhost:18010/           |
 
 ### Update Latest Image 
-`
-make down  
-make pull  
-make dev.up 
-`
+```
+make down     
+make pull     
+make dev.up    
+```
