@@ -23,3 +23,8 @@ Upgrade PIP
 ```
 pip install --upgrade pip
 ```
+membuat virtual environment
+```
+virtualenv env
+source env/bin/activate
+```
