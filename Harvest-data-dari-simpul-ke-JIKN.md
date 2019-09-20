@@ -14,7 +14,7 @@ php symfony export:bulk --public --items-until-update=5 --single-slug="nama_slug
 php symfony csv:export --public --items-until-update=5 --single-slug="arsip-statis-direktorat-pembangunan-desa-ditbangdes" /home/anri/XML_FOR_JIKN/arsip-statis-direktorat-pembangunan-desa-ditbangdes.csv
 ```
 ```
-php symfony csv:export --public --items-until-update=5 --single-slug="arsip-statis-direktorat-pembangunan-desa-ditbangdes" /home/anri/XML_FOR_JIKN/arsip-statis-direktorat-pembangunan-desa-ditbangdes.csv
+php symfony csv:export --single-slug="slug-name" /nama-file.csv
 ```
 
 4. download file xml/csv dari server sumber data ke server tujuan
