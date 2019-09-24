@@ -5,6 +5,7 @@ Tentukan Simpul yang akan di harvest
 2. masuk ke direktori simpul (/usr/share/nginx/nama_simpul)
 3. jalankan perintah export (arsip terpublikasi)
 
+## Export Data 
 ### Format XML 
 ```
 php symfony export:bulk --public --items-until-update=5 --single-slug="nama_slug" /home/anri/XML_FOR_JIKN/nama_deskripsi.xml
