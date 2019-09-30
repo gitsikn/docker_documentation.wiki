@@ -17,3 +17,7 @@ sudo mkfs.ext4 /dev/sdb
 ```
 sudo mount /dev/sdb /mnt/sdb
 ```
+Permanent (To mount it automatically after each reboot)
+```
+nano /etc/fstab
+```
