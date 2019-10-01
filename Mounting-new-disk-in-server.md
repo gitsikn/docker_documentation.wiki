@@ -4,6 +4,8 @@ melihat partisi/disk yang tersedia pada server, misalnya sda, sdb
 
 ```
 fdisk -l
+atau 
+lsblk -l
 ```
 ### membuat partisi
 ```
