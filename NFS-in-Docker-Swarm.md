@@ -25,14 +25,14 @@ chown nfsnobody:nfsnobody /var/nfsshare
 ```
 4. start and enable service
 ```
-systemctl enable rpcbind
-systemctl enable nfs-server
-systemctl enable nfs-lock
-systemctl enable nfs-idmap
-systemctl start rpcbind
-systemctl start nfs-server
-systemctl start nfs-lock
-systemctl start nfs-idmap
+systemctl enable rpcbind \
+&& systemctl enable nfs-server \
+&& systemctl enable nfs-lock \
+&& systemctl enable nfs-idmap \
+&& systemctl start rpcbind \
+&& systemctl start nfs-server \
+&& systemctl start nfs-lock \
+&& systemctl start nfs-idmap
 ```
 5. membuat file yang berisi konfigurasi informasi client dan hak yang diberikan 
 ```
