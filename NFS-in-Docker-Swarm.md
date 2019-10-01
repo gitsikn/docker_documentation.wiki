@@ -3,12 +3,12 @@
 https://www.howtoforge.com/nfs-server-and-client-on-centos-7
 
 
-https://gist.github.com/ruanbekker/4a9c0d250bce9f84482f2a788ce92131#file-docker-nfs-volumes-md  
-https://blog.dahanne.net/2017/11/20/docker-swarm-and-nfs-volumes/
-https://sysadmins.co.za/docker-swarm-persistent-storage-with-nfs/
-http://rockstor.com/docs/install.html
-https://github.com/ContainX/docker-volume-netshare
-https://www.portainer.io/2018/07/use-nfs-docker-local%E2%80%8B-volume-driver-portainer-io/
+https://gist.github.com/ruanbekker/4a9c0d250bce9f84482f2a788ce92131#file-docker-nfs-volumes-md    
+https://blog.dahanne.net/2017/11/20/docker-swarm-and-nfs-volumes/  
+https://sysadmins.co.za/docker-swarm-persistent-storage-with-nfs/  
+http://rockstor.com/docs/install.html  
+https://github.com/ContainX/docker-volume-netshare  
+https://www.portainer.io/2018/07/use-nfs-docker-local%E2%80%8B-volume-driver-portainer-io/  
 
 
 
