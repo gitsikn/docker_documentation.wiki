@@ -14,6 +14,7 @@ fdisk /dev/sdb
 Formating Disk
 ```
 sudo mkfs.ext4 /dev/sdb
+sudo mkfs.xfs /dev/sdb
 ```
 ### Mounting 
 ```
