@@ -1,0 +1,83 @@
+
+konek ke vpn
+
+C:\Windows\System32\drivers\etc\host
+tambahkan baris 
+
+192.168.101.100		 portainer.sikn.go.id
+masuk ke cmd
+> ipconfig /flushdns
+test ping ke alamat :    portainer.sikn.go.id
+login ke portainer: 
+
+
+git clone -b stable/2.5.x https://github.com/gitsikn/atom.git pangandarankab
+
+chmod -R 755 /mnt/docker_volume \
+&& chown -R nfsnobody:nfsnobody /mnt/docker_volume
+
+referensi docker-stack
+-------------------------------
+https://github.com/gitsikn/atom/blob/stable/2.5.x/docker/docker-stack.yml
+
+sesuaikan nama_simpul
+
+membuat stack dengan nama simpul
+deploy
+
+jalankan di container "atom"
+
+make -C plugins/arDominionPlugin
+php symfony tools:purge --demo
+
+publish port (jangan bentrok)
+
+test di browser
+http://192.168.101.100:63106
+
+https://github.com/gitsikn/docker_documentation/wiki/6.-Migrasi-Data
+
+Hapus database
+mysql -u root -p -e 'drop database ut;'
+
+membuat database baru
+mysql -u root -p -e 'create database ut character set utf8 collate utf8_unicode_ci;'
+
+
+
+
+download data
+
+mkdir -p /mnt/docker_volume/nama_simpul/backup_data/backup_sql \
+rsync -r -v --progress -e ssh anri@103.28.21.27:/tmp/pangandarankab.sql /mnt/docker_volume/pangandarankab/percona_data
+
+restore
+
+mysql -u root -p pangandarankab < /var/lib/mysql/pangandarankab.sql;
+
+lokasi: container atom:
+php symfony tools:upgrade-sql \
+&& php symfony search:cc \
+&& php symfony search:populate
+
+
+Download Objek Digital
+
+mkdir -p /backup_data/pangandarankab/objek-digital \
+&& rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/uploads /backup_data/pangandarankab/objek-digital
+
+cp -rf /backup_data/pangandarankab/objek-digital/uploads /mnt/docker_volume/pangandarankab/ \
+&& chmod -R 0755 /mnt/docker_volume/pangandarankab/uploads
+
+Logo dan Favicon
+
+rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/images/logo.png /mnt/docker_volume/pangandarankab/images
+rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/favicon.ico /mnt/docker_volume/pangandarankab
+chmod 644 /mnt/docker_volume/pangandarankab/favicon.ico 
+chmod 644 /mnt/docker_volume/pangandarankab/images/logo.png
+
+
+
+
+
+
