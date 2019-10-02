@@ -11,7 +11,7 @@ test ping ke alamat :    portainer.sikn.go.id
 login ke portainer: 
 
 
-git clone -b stable/2.5.x https://github.com/gitsikn/atom.git pangandarankab
+git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul
 
 chmod -R 755 /mnt/docker_volume \
 && chown -R nfsnobody:nfsnobody /mnt/docker_volume
