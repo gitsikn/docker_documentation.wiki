@@ -16,7 +16,7 @@ cd /mnt/docker_volume \
 ```
 
 ```
-sudo chmod -R 755 /mnt/docker_volume \
+sudo chmod -R 775 /mnt/docker_volume \
 && sudo chown -R nfsnobody:nfsnobody /mnt/docker_volume
 ```
 
