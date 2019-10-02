@@ -26,7 +26,9 @@ referensi docker-stack
 
 > sesuaikan nama_simpul dengan nama simpul yang akan dideploy
 
+1. Masuk kedalam Portainer 
 membuat stack dengan nama simpul
+
 deploy
 
 jalankan di container "atom"
