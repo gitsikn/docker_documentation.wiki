@@ -24,7 +24,7 @@ referensi docker-stack
 -------------------------------
 > https://github.com/gitsikn/atom/blob/stable/2.5.x/docker/docker-stack.yml
 
-sesuaikan nama_simpul
+> sesuaikan nama_simpul dengan nama simpul yang akan dideploy
 
 membuat stack dengan nama simpul
 deploy
