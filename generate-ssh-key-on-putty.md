@@ -16,7 +16,7 @@ usermod -aG wheel username
 ```
 
 ```
-mkdir -p ~/.ssh | touch ~/.ssh/authorized_keys
-chmod 0700 ~/.ssh; chmod 0644 ~/.ssh/authorized_keys
-nano ~/.ssh/authorized_keys (kopi public key)
+mkdir -p ~/.ssh | touch ~/.ssh/authorized_keys  
+chmod 0700 ~/.ssh; chmod 0644 ~/.ssh/authorized_keys  
+nano ~/.ssh/authorized_keys (kopi public key)  
 ```
