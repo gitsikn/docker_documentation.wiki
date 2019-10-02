@@ -2,8 +2,8 @@ https://www.hostinger.com/tutorials/vps/how-to-generate-ssh-keys-on-putty
 
 membuat user dengan hak akses sudoers
 
-Ubuntu
-``
+Ubuntu  
+```
 adduser username
 usermod -aG sudo username
 ``
