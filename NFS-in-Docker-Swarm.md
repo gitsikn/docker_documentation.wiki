@@ -26,7 +26,7 @@ mkdir /var/nfsshare
 ```
 3. atur permisi dari directory /var/nfsshare
 ```
-chmod -R 755 /var/nfsshare
+chmod -R 777 /var/nfsshare
 chown nfsnobody:nfsnobody /var/nfsshare
 ```
 4. start and enable service
