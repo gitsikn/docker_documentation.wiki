@@ -33,8 +33,10 @@ deploy
 
 jalankan di container "atom"
 
-make -C plugins/arDominionPlugin
-php symfony tools:purge --demo
+```
+make -C plugins/arDominionPlugin \
+&& php symfony tools:purge --demo
+```
 
 publish port (jangan bentrok)
 
