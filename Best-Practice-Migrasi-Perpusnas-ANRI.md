@@ -15,8 +15,10 @@ cd /mnt/docker_volume \
 git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul
 ```
 
+```
 chmod -R 755 /mnt/docker_volume \
 && chown -R nfsnobody:nfsnobody /mnt/docker_volume
+```
 
 referensi docker-stack
 -------------------------------
