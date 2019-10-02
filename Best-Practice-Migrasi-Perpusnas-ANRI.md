@@ -22,7 +22,7 @@ sudo chmod -R 755 /mnt/docker_volume \
 
 referensi docker-stack
 -------------------------------
-https://github.com/gitsikn/atom/blob/stable/2.5.x/docker/docker-stack.yml
+> https://github.com/gitsikn/atom/blob/stable/2.5.x/docker/docker-stack.yml
 
 sesuaikan nama_simpul
 
