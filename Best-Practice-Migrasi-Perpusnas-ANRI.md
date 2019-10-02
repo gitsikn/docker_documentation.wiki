@@ -12,7 +12,7 @@ login ke portainer:
 
 ```
 cd /mnt/docker_volume \
-sudo git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul
+&& sudo git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul
 ```
 
 ```
