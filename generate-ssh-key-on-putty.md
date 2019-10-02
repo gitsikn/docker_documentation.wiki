@@ -1,0 +1,1 @@
+https://www.hostinger.com/tutorials/vps/how-to-generate-ssh-keys-on-putty
