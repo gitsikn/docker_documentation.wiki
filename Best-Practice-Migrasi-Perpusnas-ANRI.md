@@ -16,8 +16,8 @@ cd /mnt/docker_volume \
 ```
 
 ```
-sudo chmod -R 775 /mnt/docker_volume \
-&& sudo chown -R nfsnobody:nfsnobody /mnt/docker_volume
+sudo chmod -R 775 /mnt/docker_volume/nama_simpul \
+&& sudo chown -R nfsnobody:nfsnobody /mnt/docker_volume/nama/simpul
 ```
 
 referensi docker-stack
