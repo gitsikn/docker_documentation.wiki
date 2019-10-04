@@ -73,7 +73,7 @@ php symfony tools:upgrade-sql \
 ```
 ### Download Objek Digital
 ```
-mkdir -p /backup_data/pangandarankab/objek-digital \
+mkdir -p /backup_data/nama_simpul/objek-digital \
 && rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/uploads /backup_data/nama_simpul/objek-digital
 ```
 ```
@@ -83,6 +83,7 @@ cp -rf /backup_data/nama_simpul/objek-digital/uploads /mnt/docker_volume/nama_si
 ### Logo dan Favicon
 ```
 rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/images/logo.png /mnt/docker_volume/pangandarankab/images
+```
 ```
 rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/favicon.ico /mnt/docker_volume/pangandarankab
 ```
