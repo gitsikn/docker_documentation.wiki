@@ -48,9 +48,9 @@ http://192.168.101.100:63106
 https://github.com/gitsikn/docker_documentation/wiki/6.-Migrasi-Data
 
 ### Membuat database baru
-```
-> Lokasi Eksekusi: Container Percona (database)
 
+> Lokasi Eksekusi: Container Percona (database)
+```
 mysql -u root -p -e 'drop database nama_simpul;'
 mysql -u root -p -e 'create database nama_simpul character set utf8 collate utf8_unicode_ci;'
 ```
