@@ -50,12 +50,11 @@ http://192.168.101.100:63106
 
 https://github.com/gitsikn/docker_documentation/wiki/6.-Migrasi-Data
 
-Hapus database
-mysql -u root -p -e 'drop database ut;'
-
-membuat database baru
-mysql -u root -p -e 'create database ut character set utf8 collate utf8_unicode_ci;'
-
+### Membuat database baru
+```
+mysql -u root -p -e 'drop database nama_simpul;'
+mysql -u root -p -e 'create database nama_simpul character set utf8 collate utf8_unicode_ci;'
+```
 
 
 
