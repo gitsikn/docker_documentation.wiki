@@ -46,19 +46,18 @@ test di browser
 http://192.168.101.100:63106
 
 https://github.com/gitsikn/docker_documentation/wiki/6.-Migrasi-Data
-> Lokasi Eksekusi: Container Percona (database)
+
 ### Membuat database baru
 ```
+> Lokasi Eksekusi: Container Percona (database)
+
 mysql -u root -p -e 'drop database nama_simpul;'
 mysql -u root -p -e 'create database nama_simpul character set utf8 collate utf8_unicode_ci;'
 ```
-
-
-
-download data
+### Download data
 
 mkdir -p /mnt/docker_volume/nama_simpul/backup_data/backup_sql \
-rsync -r -v --progress -e ssh anri@103.28.21.27:/tmp/pangandarankab.sql /mnt/docker_volume/pangandarankab/percona_data
+rsync -r -v --progress -e ssh anri@103.28.21.27:/tmp/nama_simpul.sql /mnt/docker_volume/nama_simpul/percona_data
 
 restore
 
