@@ -16,11 +16,10 @@ cd /mnt/docker_volume \
 ```
 
 ```
-sudo chmod -R 775 /mnt/docker_volume/nama_simpul/percona_data \
-&& sudo chmod -R 775 /mnt/docker_volume/nama_simpul/elasticsearch_data \
+sudo chmod -R 777 /mnt/docker_volume/nama_simpul/percona_data \
+&& sudo chmod -R 777 /mnt/docker_volume/nama_simpul/elasticsearch_data \
 && sudo chown -R nfsnobody:nfsnobody /mnt/docker_volume/nama_simpul/percona_data \
 && sudo chown -R nfsnobody:nfsnobody /mnt/docker_volume/nama_simpul/elasticsearch_data
-
 
 
 
