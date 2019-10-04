@@ -71,23 +71,25 @@ php symfony tools:upgrade-sql \
 && php symfony search:cc \
 && php symfony search:populate
 ```
-
-
-Download Objek Digital
-
+### Download Objek Digital
+```
 mkdir -p /backup_data/pangandarankab/objek-digital \
-&& rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/uploads /backup_data/pangandarankab/objek-digital
-
-cp -rf /backup_data/pangandarankab/objek-digital/uploads /mnt/docker_volume/pangandarankab/ \
-&& chmod -R 0755 /mnt/docker_volume/pangandarankab/uploads
-
-Logo dan Favicon
-
+&& rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/uploads /backup_data/nama_simpul/objek-digital
+```
+```
+cp -rf /backup_data/nama_simpul/objek-digital/uploads /mnt/docker_volume/nama_simpul/ \
+&& chmod -R 0755 /mnt/docker_volume/nama_simpul/uploads
+```
+### Logo dan Favicon
+```
 rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/images/logo.png /mnt/docker_volume/pangandarankab/images
+```
 rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/favicon.ico /mnt/docker_volume/pangandarankab
-chmod 644 /mnt/docker_volume/pangandarankab/favicon.ico 
-chmod 644 /mnt/docker_volume/pangandarankab/images/logo.png
-
+```
+```
+chmod 644 /mnt/docker_volume/pangandarankab/favicon.ico \
+&& chmod 644 /mnt/docker_volume/pangandarankab/images/logo.png
+```
 
 
 
