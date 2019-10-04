@@ -20,9 +20,6 @@ sudo chmod -R 777 /mnt/docker_volume/nama_simpul/percona_data \
 && sudo chmod -R 777 /mnt/docker_volume/nama_simpul/elasticsearch_data \
 && sudo chown -R nfsnobody:nfsnobody /mnt/docker_volume/nama_simpul/percona_data \
 && sudo chown -R nfsnobody:nfsnobody /mnt/docker_volume/nama_simpul/elasticsearch_data
-
-
-
 ```
 
 referensi docker-stack
@@ -49,7 +46,7 @@ test di browser
 http://192.168.101.100:63106
 
 https://github.com/gitsikn/docker_documentation/wiki/6.-Migrasi-Data
-
+> Lokasi Eksekusi: Container Percona (database)
 ### Membuat database baru
 ```
 mysql -u root -p -e 'drop database nama_simpul;'
