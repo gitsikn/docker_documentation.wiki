@@ -24,7 +24,7 @@ sudo chmod -R 777 /mnt/docker_volume/nama_simpul/percona_data \
 
 referensi docker-stack
 -------------------------------
-> https://github.com/gitsikn/atom/blob/stable/2.5.x/docker/docker-stack.yml
+> https://github.com/gitsikn/atom/blob/stable/2.5.x/docker/docker-stack-nfs.yml
 
 > sesuaikan nama_simpul dengan nama simpul yang akan dideploy
 
