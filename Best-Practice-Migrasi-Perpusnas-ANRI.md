@@ -69,11 +69,12 @@ mysql -u root -p nama_simpul < /var/lib/mysql/nama_simpul.sql;
 ```
 php symfony tools:upgrade-sql 
 ```
-````
+```
 php symfony cc \
 && php symfony search:populate
 ```
 ### Download Objek Digital
+
 ```
 mkdir -p /backup_data/nama_simpul/objek-digital \
 && rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/uploads /backup_data/nama_simpul/objek-digital
