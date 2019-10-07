@@ -67,8 +67,10 @@ mysql -u root -p nama_simpul < /var/lib/mysql/nama_simpul.sql;
 
 > lokasi: container atom
 ```
-php symfony tools:upgrade-sql \
-&& php symfony search:cc \
+php symfony tools:upgrade-sql 
+```
+````
+php symfony cc \
 && php symfony search:populate
 ```
 ### Download Objek Digital
