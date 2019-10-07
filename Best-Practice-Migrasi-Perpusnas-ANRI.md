@@ -85,14 +85,14 @@ cp -rf /backup_data/nama_simpul/objek-digital/uploads /mnt/docker_volume/nama_si
 ```
 ### Logo dan Favicon
 ```
-rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/images/logo.png /mnt/docker_volume/pangandarankab/images
+rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/images/logo.png /mnt/docker_volume/nama_simpul/images
 ```
 ```
-rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/pangandarankab/favicon.ico /mnt/docker_volume/pangandarankab
+rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/favicon.ico /mnt/docker_volume/nama_simpul
 ```
 ```
-chmod 644 /mnt/docker_volume/pangandarankab/favicon.ico \
-&& chmod 644 /mnt/docker_volume/pangandarankab/images/logo.png
+chmod 644 /mnt/docker_volume/nama_simpul/favicon.ico \
+&& chmod 644 /mnt/docker_volume/nama_simpul/images/logo.png
 ```
 
 
