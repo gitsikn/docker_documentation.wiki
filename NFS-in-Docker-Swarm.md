@@ -64,14 +64,19 @@ firewall-cmd --reload
 ---------------------
 CLIENT SIDE
 ---------------------
-
+CentOS
 1. Install the nfs-utild package
 ```
 yum install nfs-utils
 ```
+Ubuntu
+```
+sudo apt-get install nfs-common
+```
 2. membuat NFS directory mounts points
 ```
-mkdir -p /mnt/nfs/var/nfsshare
+mkdir -p /mnt/docker_volume  
+sudo chown nobody:nogroup /mnt/docker_volume
 ```
 3. mount nfs ke directory yg sudah dibuat pada sisi client 
 ```
