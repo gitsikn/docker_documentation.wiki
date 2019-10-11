@@ -9,9 +9,9 @@ c. make
 # Install Devstack
 ```
 mkdir /openedx \
-cd /openedx \
-git clone https://github.com/edx/devstack \
-cd devstack
+&& cd /openedx \
+&& git clone https://github.com/edx/devstack \
+&& cd devstack
 ```
 ```
 git checkout open-release/ironwood.master
