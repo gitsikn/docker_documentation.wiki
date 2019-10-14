@@ -1,4 +1,4 @@
-###NFS in centos  
+### NFS in centos  
 
 https://www.howtoforge.com/nfs-server-and-client-on-centos-7
 
