@@ -80,7 +80,7 @@ sudo chown nobody:nogroup /mnt/docker_volume
 ```
 3. mount nfs ke directory yg sudah dibuat pada sisi client 
 ```
-mount -t nfs 192.168.101.100:/var/nfsshare /mnt/nfs/var/nfsshare/
+mount -t nfs 192.168.101.30:export/container /mnt/docker_volume
 ```
 4. cek nfs 
 ```
