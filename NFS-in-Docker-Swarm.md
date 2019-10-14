@@ -92,7 +92,7 @@ nano /etc/fstab
 ```
 ```
 [...]
-192.168.101.100:/var/nfsshare    /mnt/nfs/var/nfsshare   nfs defaults 0 0
+192.168.101.30:export/container    /mnt/docker_volume   nfs defaults 0 0
 ```
 
 
