@@ -25,3 +25,12 @@ format disk (lsblk)
 (gluster2)# lsblk
 ```` 
 ### Install GlusterFS
+```
+yum install wget
+yum install centos-release-gluster -y
+yum install epel-release -y
+yum install glusterfs-server -y
+systemctl start glusterd
+systemctl enable glusterd
+```
+
