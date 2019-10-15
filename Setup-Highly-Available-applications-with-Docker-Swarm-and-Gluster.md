@@ -10,21 +10,16 @@ format disk (lsblk)
 
 ### Gluster 1
 ```
+(gluster1)# mkdir -p /gluster/bricks/1
 (gluster1)# mkfs.xfs /dev/sdb
 (gluster1)# echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
 (gluster1)# mount -a
 ```
 ### Gluster 2
 ```
+(gluster2)# mkdir -p /gluster/bricks/2
 (gluster2)# mkfs.xfs /dev/sdb
 (gluster2)# echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
 (gluster2)# mount -a
 ```` 
-Create directories for GlusterFS storage  
-```
-(gluster1)# mkdir -p /gluster/bricks/1
-(gluster2)# mkdir -p /gluster/bricks/2
-```
-
-
 ### Install GlusterFS
