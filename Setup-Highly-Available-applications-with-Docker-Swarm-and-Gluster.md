@@ -6,7 +6,7 @@ http://embaby.com/blog/using-glusterfs-docker-swarm-cluster/
 buat disk (shareable)
 attach to vm 
 
-format disk 
+format disk (lsblk)  
 ```
 mkfs.xfs /dev/sdb
 ```` 
