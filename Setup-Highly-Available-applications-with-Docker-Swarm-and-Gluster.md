@@ -7,9 +7,16 @@ buat disk (shareable)
 attach to vm 
 
 format disk (lsblk)  
+
+### Gluster 2
 ```
 (gluster1)# mkfs.xfs /dev/sdb
+(gluster1)# echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
 (gluster1)# mount -a
+```
+### Gluster 1
+```
+(gluster2)# echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
 (gluster2)# mkfs.xfs /dev/sdb
 (gluster2)# mount -a
 ```` 
@@ -18,9 +25,6 @@ Create directories for GlusterFS storage
 (gluster1)# mkdir -p /gluster/bricks/1
 (gluster2)# mkdir -p /gluster/bricks/2
 ```
-mounting disk ke directory
-```
-echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
-```
+
 
 ### Install GlusterFS
