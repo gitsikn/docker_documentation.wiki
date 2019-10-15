@@ -8,11 +8,15 @@ attach to vm
 
 format disk (lsblk)  
 ```
-mkfs.xfs /dev/sdb
+(gluster1)# mkfs.xfs /dev/sdb
+(gluster1)# mount -a
+(gluster2)# mkfs.xfs /dev/sdb
+(gluster2)# mount -a
 ```` 
 Create directories for GlusterFS storage  
 ```
-mkdir -p /gluster/bricks/1
+(gluster1)# mkdir -p /gluster/bricks/1
+(gluster2)# mkdir -p /gluster/bricks/2
 ```
 mounting disk ke directory
 ```
