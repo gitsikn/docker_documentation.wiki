@@ -58,3 +58,11 @@ firewall-cmd --reload
 (gluster1)# gluster peer probe gluster3
 (gluster1)# gluster peer status
 ```
+### Setup the Gluster “replicated volume”
+```
+(gluster1)# gluster volume create gfs \
+replica 3 \
+gluster1:/gluster/bricks/1/brick \
+gluster2:/gluster/bricks/2/brick \
+gluster3:/gluster/bricks/3/brick
+```
