@@ -6,11 +6,10 @@ http://embaby.com/blog/using-glusterfs-docker-swarm-cluster/
 buat disk (shareable)
 attach to vm 
 
-format
-lsblk (menentukan disk)
+format disk 
 ```
 mkfs.xfs /dev/sdb
-````
+```` 
 Create directories for GlusterFS storage  
 ```
 mkdir -p /gluster/bricks/1
