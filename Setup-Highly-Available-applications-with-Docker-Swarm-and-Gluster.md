@@ -74,3 +74,14 @@ gluster3:/gluster/bricks/3/brick
 ```
 (gluster1)# gluster volume set gfs auth.allow 192.168.101.101,192.168.101.102,192.168.101.103
 ```
+### Mount the glusterFS volume where applications can access the files
+```
+(gluster1)# echo 'localhost:/gfs /sikn glusterfs defaults,_netdev,backupvolfile-server=localhost 0 0' >> /etc/fstab
+(gluster1)# mount.glusterfs localhost:/gfs /sikn
+
+(gluster2)# echo 'localhost:/gfs /sikn glusterfs defaults,_netdev,backupvolfile-server=localhost 0 0' >> /etc/fstab
+(gluster2)# mount.glusterfs localhost:/gfs /sikn
+
+(gluster3)# echo 'localhost:/gfs /sikn glusterfs defaults,_netdev,backupvolfile-server=localhost 0 0' >> /etc/fstab
+(gluster3)# mount.glusterfs localhost:/gfs /sikn
+```
