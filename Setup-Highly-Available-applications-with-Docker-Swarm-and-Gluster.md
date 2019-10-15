@@ -53,6 +53,8 @@ firewall-cmd --zone=public --add-port=111/tcp --add-port=139/tcp --add-port=445/
 firewall-cmd --reload
 ```
 ### Peer with other Gluster VMs
+```
 (gluster1)# gluster peer probe gluster2
 (gluster1)# gluster peer probe gluster3
 (gluster1)# gluster peer status
+```
