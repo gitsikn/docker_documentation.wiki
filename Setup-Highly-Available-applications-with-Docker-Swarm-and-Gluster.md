@@ -16,8 +16,8 @@ format disk (lsblk)
 ```
 ### Gluster 2
 ```
-(gluster2)# echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
 (gluster2)# mkfs.xfs /dev/sdb
+(gluster2)# echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
 (gluster2)# mount -a
 ```` 
 Create directories for GlusterFS storage  
