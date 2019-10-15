@@ -8,13 +8,13 @@ attach to vm
 
 format disk (lsblk)  
 
-### Gluster 2
+### Gluster 1
 ```
 (gluster1)# mkfs.xfs /dev/sdb
 (gluster1)# echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
 (gluster1)# mount -a
 ```
-### Gluster 1
+### Gluster 2
 ```
 (gluster2)# echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
 (gluster2)# mkfs.xfs /dev/sdb
