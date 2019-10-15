@@ -24,6 +24,14 @@ format disk (lsblk)
 (gluster2)# mount -a
 (gluster2)# lsblk
 ```` 
+### Gluster 3
+```
+(gluster3)# mkdir -p /gluster/bricks/3
+(gluster3)# mkfs.xfs /dev/sdb
+(gluster3)# echo '/dev/sdb /gluster/bricks/3 xfs defaults 0 0' >> /etc/fstab
+(gluster3)# mount -a
+(gluster3)# lsblk
+```` 
 ### Install GlusterFS
 ### CentOS
 ```
