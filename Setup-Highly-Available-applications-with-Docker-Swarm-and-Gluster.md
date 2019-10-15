@@ -66,3 +66,7 @@ gluster1:/gluster/bricks/1/brick \
 gluster2:/gluster/bricks/2/brick \
 gluster3:/gluster/bricks/3/brick
 ```
+```
+(gluster1)# gluster volume start gfs
+(gluster1)# gluster volume status gfs
+```
