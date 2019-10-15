@@ -1,7 +1,7 @@
 https://medium.com/running-a-software-factory/setup-3-node-high-availability-cluster-with-glusterfs-and-docker-swarm-b4ff80c6b5c3
 
 http://embaby.com/blog/using-glusterfs-docker-swarm-cluster/
-| https://www.linuxtechi.com/setup-glusterfs-storage-on-centos-7-rhel-7/
+https://www.linuxtechi.com/setup-glusterfs-storage-on-centos-7-rhel-7/
 
 
 buat disk (shareable)
@@ -36,12 +36,12 @@ format disk (lsblk)
 ### Install GlusterFS
 ### CentOS
 ```
-yum install wget -y /
-&& yum install centos-release-gluster -y /
-&& yum install epel-release -y /
-&& yum install glusterfs-server -y /
-&& systemctl start glusterd /
-&& systemctl enable glusterd /
+yum install wget -y \
+&& yum install centos-release-gluster -y \
+&& yum install epel-release -y \
+&& yum install glusterfs-server -y \
+&& systemctl start glusterd \
+&& systemctl enable glusterd \
 && systemctl status glusterd
 ```
 ### Open Firewall
@@ -52,3 +52,7 @@ firewall-cmd --zone=public --add-service=nfs --add-service=samba --add-service=s
 firewall-cmd --zone=public --add-port=111/tcp --add-port=139/tcp --add-port=445/tcp --add-port=965/tcp --add-port=2049/tcp --add-port=38465-38469/tcp --add-port=631/tcp --add-port=111/udp --add-port=963/udp --add-port=49152-49251/tcp --permanent
 firewall-cmd --reload
 ```
+### Peer with other Gluster VMs
+(gluster1)# gluster peer probe gluster2
+(gluster1)# gluster peer probe gluster3
+(gluster1)# gluster peer status
