@@ -70,3 +70,7 @@ gluster3:/gluster/bricks/3/brick
 (gluster1)# gluster volume start gfs
 (gluster1)# gluster volume status gfs
 ```
+### Setup security and authentication for this volume
+```
+(gluster1)# gluster volume set gfs auth.allow 192.168.101.101,192.168.101.102,192.168.101.103
+```
