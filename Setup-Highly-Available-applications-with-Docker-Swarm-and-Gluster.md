@@ -85,3 +85,7 @@ gluster3:/gluster/bricks/3/brick
 (gluster3)# echo 'localhost:/gfs /sikn glusterfs defaults,_netdev,backupvolfile-server=localhost 0 0' >> /etc/fstab
 (gluster3)# mount.glusterfs localhost:/gfs /sikn
 ```
+### Verify
+```
+df -Th
+```
