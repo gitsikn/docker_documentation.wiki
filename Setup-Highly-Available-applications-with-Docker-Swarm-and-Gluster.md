@@ -33,6 +33,9 @@ format disk (lsblk)
 (gluster3)# mount -a
 (gluster3)# lsblk
 ```` 
+> Lakukan hal yang sama apabila ada penambahan gluster
+
+
 ### Install GlusterFS
 ### CentOS
 ```
