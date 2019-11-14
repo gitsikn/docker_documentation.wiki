@@ -1,17 +1,14 @@
 
 konek ke vpn
 
-C:\Windows\System32\drivers\etc\host
-tambahkan baris 
+Buka Portainer  
+http://192.168.101.102:9000  
 
-192.168.101.100		 portainer.sikn.go.id
-masuk ke cmd
-> ipconfig /flushdns
-test ping ke alamat :    portainer.sikn.go.id
 login ke portainer: 
 
+Lokasi: Worker (101.102.103.104)
 ```
-cd /mnt/docker_volume \
+cd /sikn \
 && sudo git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul
 ```
 
