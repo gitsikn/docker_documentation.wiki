@@ -9,6 +9,30 @@ attach to vm
 
 format disk (lsblk)  
 
+**Edit /etc/hosts**
+
+```
+(gluster1)# cat /etc/hosts
+127.0.0.1       localhost
+192.168.101.101   gluster1
+192.168.101.102   gluster2
+192.168.101.103   gluster3
+```
+```
+(gluster2)# cat /etc/hosts
+127.0.0.1       localhost
+192.168.101.101   gluster1
+192.168.101.102   gluster2
+192.168.101.103   gluster3
+```
+```
+(gluster3)# cat /etc/hosts
+127.0.0.1       localhost
+192.168.101.101   gluster1
+192.168.101.102   gluster2
+192.168.101.103   gluster3
+```
+
 ### Gluster 1
 ```
 (gluster1)# mkdir -p /gluster/bricks/1
