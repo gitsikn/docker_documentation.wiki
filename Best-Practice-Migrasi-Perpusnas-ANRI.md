@@ -13,7 +13,8 @@ cd /sikn \
 ```
 
 ```
-sudo chmod -R 777 /sikn/nama_simpul
+sudo chmod -R 777 /sikn/nama_simpul/percona_data \
+&& sudo chmod -R 777 /sikn/nama_simpul/elasticsearch_data
 ```
 
 referensi docker-stack
