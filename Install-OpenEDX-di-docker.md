@@ -1,7 +1,7 @@
 # Referensi   
 https://edx.readthedocs.io/projects/edx-installing-configuring-and-running/en/latest/installation/install_devstack.html
 
-Prerequisite:
+Prerequisite:  
 a. docker    
 b. docker-compose  
 c. make  
