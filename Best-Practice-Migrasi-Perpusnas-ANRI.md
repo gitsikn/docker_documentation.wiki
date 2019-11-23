@@ -53,6 +53,10 @@ mysql -u root -p -e 'create database nama_simpul character set utf8 collate utf8
 ```
 rsync -r -v --progress -e ssh anri@103.28.21.27:/tmp/nama_simpul.sql /sikn/nama_simpul/percona_data
 ```
+atau jika menggunakan port tertentu 
+```
+rsync -r -v --progress -e 'ssh -p 221' anri@103.28.21.27:/tmp/nama_simpul.sql /sikn/nama_simpul/percona_data
+```
 ### Restore Database
 > lokasi: Container Database
 ```
