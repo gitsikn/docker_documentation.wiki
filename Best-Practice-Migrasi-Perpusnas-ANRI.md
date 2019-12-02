@@ -11,6 +11,9 @@ Lokasi: Worker (101.102.103.104)
 cd /sikn \
 && sudo git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul
 ```
+```
+git clone -b qa/2.6.x https://github.com/artefactual/atom.git nama_simpul
+```
 
 ```
 sudo chmod -R 777 /sikn/nama_simpul/percona_data \
