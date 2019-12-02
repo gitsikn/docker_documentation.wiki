@@ -39,6 +39,7 @@ format disk (lsblk)
 (gluster1)# mkfs.xfs /dev/sdb
 (gluster1)# echo '/dev/sdb /gluster/bricks/1 xfs defaults 0 0' >> /etc/fstab
 (gluster1)# mount -a
+(gluster1)# mkdir /gluster/bricks/1/brick
 (gluster1)# lsblk
 ```
 ### Gluster 2
@@ -47,6 +48,7 @@ format disk (lsblk)
 (gluster2)# mkfs.xfs /dev/sdb
 (gluster2)# echo '/dev/sdb /gluster/bricks/2 xfs defaults 0 0' >> /etc/fstab
 (gluster2)# mount -a
+(gluster2)# mkdir /gluster/bricks/2/brick
 (gluster2)# lsblk
 ```` 
 ### Gluster 3
@@ -55,6 +57,7 @@ format disk (lsblk)
 (gluster3)# mkfs.xfs /dev/sdb
 (gluster3)# echo '/dev/sdb /gluster/bricks/3 xfs defaults 0 0' >> /etc/fstab
 (gluster3)# mount -a
+(gluster3)# mkdir /gluster/bricks/3/brick
 (gluster3)# lsblk
 ```` 
 > Lakukan hal yang sama apabila ada penambahan gluster
