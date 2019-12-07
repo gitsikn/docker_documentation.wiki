@@ -11,7 +11,9 @@ Lokasi: Worker (101.102.103.104)
 cd /sikn \
 && sudo git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul
 ```
+### Versi qa 2.6.x
 ```
+cd /sikn \
 git clone -b qa/2.6.x https://github.com/artefactual/atom.git nama_simpul
 ```
 
