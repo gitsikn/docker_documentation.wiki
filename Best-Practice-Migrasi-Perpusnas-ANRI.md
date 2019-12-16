@@ -63,8 +63,9 @@ atau jika menggunakan port tertentu
 rsync -r -v --progress -e 'ssh -p 221' anri@103.28.21.27:/tmp/nama_simpul.sql /sikn/nama_simpul/percona_data
 ```
 ### Copy data dari direktory backup ke lokasi database
-cp -rf /sikn/backupdata
-
+```
+cp -rf /sikn/backupdata/nama_simpul.sql /sikn/nama_simpul/percona_data
+```
 
 ### Restore Database
 > lokasi: Container Database
