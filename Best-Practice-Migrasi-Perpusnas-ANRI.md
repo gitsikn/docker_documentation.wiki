@@ -60,7 +60,7 @@ rsync -r -v --progress -e ssh anri@103.28.21.27:/tmp/nama_simpul.sql /sikn/nama_
 ```
 atau jika menggunakan port tertentu 
 ```
-rsync -r -v --progress -e 'ssh -p 221' anri@103.28.21.27:/tmp/nama_simpul.sql /sikn/nama_simpul/percona_data
+rsync -r -v --progress -e 'ssh -p 221' anri@103.28.21.27:/tmp/nama_simpul.sql /sikn/backup_data/nama_simpul
 ```
 ### Copy data dari direktory backup ke lokasi database
 ```
