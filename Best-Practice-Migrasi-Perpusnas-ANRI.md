@@ -100,11 +100,8 @@ rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/ima
 rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/favicon.ico /sikn/backup_data/nama_simpul
 ```
 ```
-chmod 644 /mnt/docker_volume/nama_simpul/favicon.ico \
-&& chmod 644 /mnt/docker_volume/nama_simpul/images/logo.png
-```
+cp -rf /sikn/backup_data/nama_simpul/favicon.ico /sikn/nama_simpul/ \
+&& chmod -R 0755 /sikn/nama_simpul/favicon.ico
 
-
-
-
-
+cp -rf /sikn/backup_data/nama_simpul/logo.png /sikn/nama_simpul/ \
+&& chmod -R 0755 /sikn/nama_simpul/images/logo.png
