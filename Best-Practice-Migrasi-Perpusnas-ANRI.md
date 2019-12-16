@@ -86,18 +86,18 @@ php symfony cc \
 
 ```
 mkdir -p /backup_data/nama_simpul/objek-digital \
-&& rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/uploads /sikn/backup_data/nama_simpul/objek-digital
+&& rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/uploads /sikn/backup_data/nama_simpul/
 ```
 ```
-cp -rf /backup_data/nama_simpul/objek-digital/uploads /mnt/docker_volume/nama_simpul/ \
-&& chmod -R 0755 /mnt/docker_volume/nama_simpul/uploads
+cp -rf /sikn/backup_data/nama_simpul/uploads /sikn/nama_simpul/ \
+&& chmod -R 0755 /sikn/nama_simpul/uploads
 ```
 ### Logo dan Favicon
 ```
-rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/images/logo.png /mnt/docker_volume/nama_simpul/images
+rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/images/logo.png /sikn/backup_data/nama_simpul
 ```
 ```
-rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/favicon.ico /mnt/docker_volume/nama_simpul
+rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/favicon.ico /sikn/backup_data/nama_simpul
 ```
 ```
 chmod 644 /mnt/docker_volume/nama_simpul/favicon.ico \
