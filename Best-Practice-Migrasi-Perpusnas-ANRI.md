@@ -88,7 +88,8 @@ php symfony cc \
 ### Download Objek Digital
 
 ```
-mkdir -p /backup_data/nama_simpul/objek-digital \
+mkdir -p /sikn/backup_data/nama_simpul/ \
+cd /sikn/backup_data/nama_simpul \
 && rsync -r -v --progress -e ssh anri@103.28.21.27:/usr/share/nginx/nama_simpul/uploads /sikn/backup_data/nama_simpul/
 ```
 ```
