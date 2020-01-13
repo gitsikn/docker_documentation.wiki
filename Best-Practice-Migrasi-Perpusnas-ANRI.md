@@ -1,17 +1,13 @@
 
 konek ke vpn
 
-Login ke server dimana aplikasi akan dideploy:   
+Login ke server/portainer dimana aplikasi akan dideploy:   
 a. worker1  
 b. worker2  
 c. worker3  
 d. worker4  
 e. worker5  
 f. worker6   
-
-login ke portainer: 
-
-Lokasi: Worker (101.102.103.104)
 ```
 cd /sikn \
 && sudo git clone -b stable/2.5.x https://github.com/gitsikn/atom.git nama_simpul
