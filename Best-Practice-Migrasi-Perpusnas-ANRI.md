@@ -1,7 +1,13 @@
 
 konek ke vpn
 
-Login ke server dimana aplikasi akan dideploy  
+Login ke server dimana aplikasi akan dideploy:
+a. worker1 
+b. worker2
+c. worker3
+d. worker4
+e. worker5
+f. worker6 
 
 login ke portainer: 
 
