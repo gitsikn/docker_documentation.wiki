@@ -1,8 +1,7 @@
 
 konek ke vpn
 
-Buka Portainer  
-http://192.168.101.102:9000  
+Login ke server dimana aplikasi akan dideploy  
 
 login ke portainer: 
 
