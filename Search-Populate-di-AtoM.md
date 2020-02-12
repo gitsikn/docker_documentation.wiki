@@ -1,6 +1,7 @@
 ### Search Populate diAtoM
+```
 php symfony search:populate --exclude-types="term,actor,informationobject"
-
+```
 Pilihan
 1. term 
 2. actor
