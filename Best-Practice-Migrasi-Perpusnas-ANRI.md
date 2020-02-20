@@ -19,8 +19,12 @@ git clone -b qa/2.6.x https://github.com/artefactual/atom.git nama_simpul
 ```
 
 ```
-sudo chmod -R 777 /sikn/nama_simpul/percona_data \
-&& sudo chmod -R 777 /sikn/nama_simpul/elasticsearch_data
+sudo chmod -R 755 /sikn/nama_simpul/percona_data \
+&& sudo chmod -R 755 /sikn/nama_simpul/elasticsearch_data
+
+sudo chown -R 999:999 /sikn/nama_simpul/percona_data \ 
+&& sudo chown -R 1000:1000 /sikn/nama_simpul/elasticsearch_data
+
 ```
 
 referensi docker-stack
