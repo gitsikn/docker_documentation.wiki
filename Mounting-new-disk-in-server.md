@@ -1,5 +1,7 @@
 ### Disk Management
 
+https://access.redhat.com/solutions/39770
+
 melihat partisi/disk yang tersedia pada server, misalnya sda, sdb
 
 ```
