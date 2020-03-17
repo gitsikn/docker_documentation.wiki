@@ -33,3 +33,11 @@ volumes:
   moodle_data:
     driver: local
 ```
+
+```
+save as docker-compose.yml 
+```
+docker-compose up -d
+```
+
+```
