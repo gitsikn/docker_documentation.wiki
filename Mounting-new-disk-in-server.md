@@ -16,6 +16,17 @@ fdisk /dev/sdb
 melihat partisi/disk yang tersedia pada server, misalnya sda, sdb
 
 ```
+fdisk /dev/sdb 
+pvcreate /dev/sdb1
+vgcreate dockervol /dev/sdb1
+lvcreate -n data -l +100%FREE dockervol
+mkfs.xfs /dev/mapper/dockervol-data
+mkdir /sikn
+nano /etc/fstab
+/dev/mapper/dockervol-data    /sikn    xfs    defaults    0    2
+```
+
+```
 fdisk -l
 atau 
 lsblk -l
