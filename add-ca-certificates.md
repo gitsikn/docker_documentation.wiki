@@ -1,4 +1,4 @@
-**Centos **
+### Centos
 
 copy cetificate ke direktori berikut: 
 > /etc/pki/ca-trust/source/anchors/  
@@ -7,6 +7,6 @@ copy cetificate ke direktori berikut:
 
 certificate dapat dalam format .pem/.crt yang bisa didownload melalui browser
 
-**Ubuntu **
+### Ubuntu
 
-**Alphine (docker)**
+### Alphine (docker)
