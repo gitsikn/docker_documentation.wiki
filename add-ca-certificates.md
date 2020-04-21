@@ -10,3 +10,6 @@ certificate dapat dalam format .pem/.crt yang bisa didownload melalui browser
 ### Ubuntu
 
 ### Alphine (docker)
+Referensi: 
+
+`update-ca-certificates`
