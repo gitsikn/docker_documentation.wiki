@@ -41,3 +41,5 @@ save as docker-compose.yml
 ```
 docker-compose up -d
 ```
+Default Username: user  
+Default password: bitnami  
