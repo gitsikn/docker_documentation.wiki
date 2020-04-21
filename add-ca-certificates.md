@@ -1,6 +1,6 @@
 **Centos **
 
-copy cetificate ke direktori berikut:
+copy cetificate ke direktori berikut: 
 > /etc/pki/ca-trust/source/anchors/
 `update-ca-certificare`
 
