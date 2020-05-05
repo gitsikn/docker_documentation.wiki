@@ -6,6 +6,6 @@ Install gearman-job-server di ubuntu
 ```
 sudo apt-get install gearman-job-server
 ```
-2. Cek stastus gearman 
+2. Cek stastus gearman  
 `systemctl status gearman-job-server`
 
