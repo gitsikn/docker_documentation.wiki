@@ -25,5 +25,8 @@ menjadi
 `servers:`
     `default: 192.168.101.73:4730`
 
+untuk melihat pilihan perintah gunakaan  
+
+`gearmand -h`
 
 
