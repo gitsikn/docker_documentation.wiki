@@ -17,6 +17,8 @@ passwd username
 usermod -aG wheel username
 ```
 
+# untuk private dan public key dapat dibuat dengan menggunakan puttygen
+sebelum copy public key masuk ke user yang diberi akses
 ```
 mkdir -p ~/.ssh | touch ~/.ssh/authorized_keys  
 chmod 0700 ~/.ssh; chmod 0644 ~/.ssh/authorized_keys  
