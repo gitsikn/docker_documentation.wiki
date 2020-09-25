@@ -1,3 +1,8 @@
+### Melihat pyshical disk di server
+```
+lsblk -S
+```
+
 ### Disk Management
 ### membuat LVM di linux  
 https://access.redhat.com/solutions/39770
