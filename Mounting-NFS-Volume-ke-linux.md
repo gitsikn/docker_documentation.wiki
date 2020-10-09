@@ -27,16 +27,16 @@ mount -a
 ```
 
 
-==============================================
-menambahkan nfs volume  dengan menggunakan portainer 
-==============================================
 
-volume > add volume 
-name : harvest_data
-driver : local
-User NFS volume: active
-Address: 192.168.101.30
-NFS version: NFS4
-mount point :  :/export/harvest_data
+## menambahkan nfs volume  dengan menggunakan portainer 
+
+
+volume > add volume   
+name : harvest_data  
+driver : local  
+User NFS volume: active  
+Address: 192.168.101.30  
+NFS version: NFS4  
+mount point :  :/export/harvest_data  
 
 
