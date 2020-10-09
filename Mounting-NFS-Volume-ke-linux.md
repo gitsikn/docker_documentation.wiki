@@ -6,7 +6,7 @@ mounting nfs volume ke linux
 Centos = yum install -y nfs-utils
 Ubuntu = sudo apt-get install nfs-common
 ```
-konfigurasi terdapat pada file /etc/fstab
+konfigurasi terdapat pada file **/etc/fstab**
 ### 1. membuat directory untuk mounting nfs
 ```
 mkdir /harvest_data
