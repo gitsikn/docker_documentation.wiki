@@ -1,11 +1,11 @@
 Referensi:
 https://www.portainer.io/2018/07/use-nfs-docker-local%E2%80%8B-volume-driver-portainer-io/
 
-mounting nfs volume ke linux 
-`
+mounting nfs volume ke linux  
+```
 Centos = yum install -y nfs-utils
 Ubuntu = sudo apt-get install nfs-common
-`
+```
 konfigurasi terdapat pada file /etc/fstab
 1. membuat directory untuk mounting nfs
 mkdir /harvest_data
