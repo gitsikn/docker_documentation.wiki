@@ -42,3 +42,4 @@ mount point :  :/export/harvest_data
 ### Membuat share directory di Rockstor
 
 masuk ke storage > Shares > create share
+pada menu File Sharing > NSF
