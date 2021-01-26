@@ -39,6 +39,6 @@ Address: 192.168.101.30
 NFS version: NFS4  
 mount point :  :/export/harvest_data  
 
-###Membuat share directory di Rockstor
+### Membuat share directory di Rockstor
 
 masuk ke storage > Shares > create share
