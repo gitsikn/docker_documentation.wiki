@@ -1,4 +1,4 @@
-1. masuk ke DNS (Cloudflare)   
+1. masuk ke DNS (Cloudflare), password terdapat pada aplikasi password management dengan keyword: cloudflare    
 2. masuk ke domain sikn.go.id > DNS > Add record   
 contoh:   
 > name: semarangkab  
