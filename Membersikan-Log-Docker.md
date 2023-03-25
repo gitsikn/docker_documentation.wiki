@@ -8,7 +8,7 @@ truncate -s 0 $(docker inspect --format='{{.LogPath}}' $(docker ps -aq))
 ```
 
 ### Menghapus log docker secara otomatis 
-
+```
 #!/bin/sh
 
 # Atur umur log yang ingin dihapus (dalam hari)
@@ -16,7 +16,7 @@ log_age=30
 
 # Dapatkan daftar ID kontainer
 container_ids=$(docker ps -a -q)
-```
+
 # Hapus log kontainer yang lebih tua dari log_age
 for id in $container_ids; do
     log_file="/var/lib/docker/containers/${id}/${id}-json.log"
